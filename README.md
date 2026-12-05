@@ -20,4 +20,4 @@ It's plain HTML and CSS: `index.html`, `style.css` and `assets/`. There is no bu
 python3 -m http.server 8000
 ```
 
-<sub>Hosted on GitHub Pages. The domain is set by `CNAME`.</sub>
+<sub>Served by Caddy from a clone of this repo.</sub>
