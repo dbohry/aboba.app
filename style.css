@@ -13,6 +13,9 @@
   --tile: #FFE08A;
   --focus: #7C3AED;
   --hover: #5B21B6;
+  --badge-tether: #7C3AED;
+  --badge-link: #3E9646;
+  --badge-img: #D63F7F;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -29,6 +32,8 @@
     --btn-fg: #14201A;
     --focus: #C4B5FD;
     --hover: #C4B5FD;
+    /* lighter purple so the badge stays visible against the dark card (3:1) */
+    --badge-tether: #8B5CF6;
   }
 }
 
@@ -156,9 +161,9 @@ h1 {
   font-size: 30px;
   color: #fff;
 }
-.badge-tether { background: #7C3AED; }
-.badge-link { background: #3E9646; }
-.badge-img { background: #D63F7F; }
+.badge-tether { background: var(--badge-tether); }
+.badge-link { background: var(--badge-link); }
+.badge-img { background: var(--badge-img); }
 .meta { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .meta strong { font-family: "Pixelify Sans", sans-serif; font-size: 24px; }
 .meta span { font-size: 15px; color: var(--muted); }
