@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>aboba.app</title>
-<meta name="description" content="Small apps, one frog.">
+<meta name="description" content="Small apps, one frog. A very serious software company run by a very small frog in a very nice suit.">
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="aboba.app">
 <meta property="og:description" content="Small apps, one frog.">
@@ -15,51 +15,175 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
+<script src="script.js?v=4" defer></script>
 </head>
 <body>
-  <header class="bar">
-    <a class="brand" href="#top">
-      <img src="assets/aboba-64.png" alt="" width="44" height="44">
-      <span>aboba<em>.app</em></span>
-    </a>
-    <nav aria-label="Main">
-      <a href="https://tether.aboba.app">Tether</a>
-      <a href="https://link.aboba.app">Link</a>
-      <a href="https://img.aboba.app">Img</a>
-      <a class="btn" href="mailto:danielbohry@gmail.com">Contact</a>
-    </nav>
-  </header>
+<header class="wrap bar">
+  <a class="brand" href="#top"><img src="assets/aboba-64.png" alt="" width="44" height="44"><span>aboba<em>.app</em></span></a>
+  <nav aria-label="Main">
+    <a href="#apps">Apps</a>
+    <a href="#team">Leadership</a>
+    <a href="#memo">How we work</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn main" href="#contact">Contact the frog</a>
+  </nav>
+</header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="tile">
-        <img src="assets/aboba.png" alt="Aboba, a grinning green pixel-art frog in a suit" width="160" height="160">
+<main id="top">
+  <section class="wrap">
+    <div class="hero">
+      <h1>Small apps, one&nbsp;frog.</h1>
+      <div class="side">
+        <p class="lede">A very serious software company, run by a very small frog in a very nice suit. Each app does exactly one job, does it well, and then goes and sits on a lily pad.</p>
+        <div class="cta">
+          <a class="btn main" href="#apps">Browse the apps <svg width="16" height="16" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 1h1v1h1v1h1v2h-1v1h-1v1h-1v-1h1v-1h-3v-2h3v-1h-1z"/></svg></a>
+          <a class="btn" href="#team">Meet the CEO</a>
+        </div>
       </div>
-      <h1>aboba<em>.app</em></h1>
-      <p>Small apps, one frog.</p>
-    </section>
+    </div>
 
-    <nav class="apps" aria-label="Apps">
-      <a class="app" href="https://tether.aboba.app">
-        <span class="badge badge-tether" aria-hidden="true">t</span>
-        <span class="meta"><strong>Tether</strong><span>t.aboba.app</span></span>
-        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M3 1h1v1h1v1h1v2h-1v1h-1v1h-1v-1h1v-1h-3v-2h3v-1h-1z"/></svg>
-      </a>
-      <a class="app" href="https://link.aboba.app">
-        <span class="badge badge-link" aria-hidden="true">l</span>
-        <span class="meta"><strong>Link</strong><span>l.aboba.app</span></span>
-        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M3 1h1v1h1v1h1v2h-1v1h-1v1h-1v-1h1v-1h-3v-2h3v-1h-1z"/></svg>
-      </a>
-      <a class="app" href="https://img.aboba.app">
-        <span class="badge badge-img" aria-hidden="true">i</span>
-        <span class="meta"><strong>Img</strong><span>i.aboba.app</span></span>
-        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M3 1h1v1h1v1h1v2h-1v1h-1v1h-1v-1h1v-1h-3v-2h3v-1h-1z"/></svg>
-      </a>
-    </nav>
-  </main>
+    <div class="scene" id="scene">
+      <svg id="pond" aria-hidden="true"></svg>
+      <p class="bubble" id="bubble" aria-live="polite">Welcome to Aboba. My door is always open. I don't have a door.</p>
+      <div class="office">
+        <button class="ceo" id="ceo" type="button" aria-label="Talk to the frog"><img id="frogimg" src="assets/aboba.png" alt="Aboba, a grinning green pixel-art frog in a suit and purple bow tie" width="512" height="512"></button>
+        <div class="desk"><span class="tray"></span><span class="mug"></span><span class="plate">A. Boba<small>Chief Executive Frog</small></span></div>
+      </div>
+      <span class="tongue" id="tongue"></span>
+      <button class="fly" id="fly" type="button" aria-label="Feed the fly to the CEO">
+        <svg viewBox="0 0 12 10" aria-hidden="true" shape-rendering="crispEdges"><rect width="5" height="4" fill="#14201A"/><rect x="1" y="1" width="3" height="2" fill="#DCEBFF"/><rect x="7" width="5" height="4" fill="#14201A"/><rect x="8" y="1" width="3" height="2" fill="#DCEBFF"/><rect x="3" y="3" width="6" height="5" fill="#14201A"/><rect x="4" y="4" width="1" height="1" fill="#E5484D"/><rect x="7" y="4" width="1" height="1" fill="#E5484D"/><rect x="5" y="6" width="2" height="1" fill="#55645A"/><rect x="3" y="8" width="1" height="2" fill="#14201A"/><rect x="8" y="8" width="1" height="2" fill="#14201A"/></svg>
+      </button>
+      <p class="tip">Click the fly. <b>Flies eaten: <span data-flies>0</span></b></p>
+    </div>
+  </section>
 
-  <footer>© 2026 aboba.app</footer>
+  <div class="ticker" aria-label="Aboba market summary">
+    <div>
+      <span>ABOBA <b class="up">3 apps &#9650;</b></span><span>FROGS <b class="eq">1 &#9644; unchanged since founding</b></span><span>FLIES <b class="up"><span data-flies>0</span> eaten &#9650;</b></span><span>MEETINGS <b class="dn">0 &#9660;</b></span><span>SUITS <b class="eq">1, freshly pressed</b></span><span>LILY PADS <b class="up">1 corner office &#9650;</b></span><span>BUZZWORDS <b class="dn">ribbit &#9660;</b></span>
+      <span aria-hidden="true">ABOBA <b class="up">3 apps &#9650;</b></span><span aria-hidden="true">FROGS <b class="eq">1 &#9644; unchanged since founding</b></span><span aria-hidden="true">FLIES <b class="up"><span data-flies>0</span> eaten &#9650;</b></span><span aria-hidden="true">MEETINGS <b class="dn">0 &#9660;</b></span><span aria-hidden="true">SUITS <b class="eq">1, freshly pressed</b></span><span aria-hidden="true">LILY PADS <b class="up">1 corner office &#9650;</b></span><span aria-hidden="true">BUZZWORDS <b class="dn">ribbit &#9660;</b></span>
+    </div>
+  </div>
+
+  <section class="band" id="apps">
+    <div class="wrap">
+      <div class="head">
+        <h2>The portfolio. Three apps, zero bloat.</h2>
+        <p class="lede">Every product here was built to do one thing. Any app that tries to do two things gets a stern talking-to in the pond.</p>
+      </div>
+      <div class="apps">
+        <article class="app">
+          <div class="shot s-tether" aria-hidden="true"><div class="phone"><img src="assets/aboba-64.png" alt=""><i>My art</i><i>Newsletter</i><i>Pond pics</i></div></div>
+          <div class="body">
+            <div class="name"><span class="badge" style="background:var(--tether)" aria-hidden="true">t</span><div><h3>Tether</h3><span class="dom">t.aboba.app</span></div></div>
+            <p>One link for everything you share. Put your profiles, projects and posts behind a single tidy page.</p>
+            <p class="note" style="color:var(--tether)"><b>The frog says:</b> <span style="color:var(--soft)">finally, a bio that fits on a lily pad.</span></p>
+          </div>
+          <a class="btn" href="https://tether.aboba.app">Open Tether <svg width="16" height="16" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 1h1v1h1v1h1v2h-1v1h-1v1h-1v-1h1v-1h-3v-2h3v-1h-1z"/></svg></a>
+        </article>
+        <article class="app">
+          <div class="shot s-link" aria-hidden="true"><div class="short"><div>https://example.com/a/very/long/url/that/just/keeps/going</div><svg width="20" height="20" viewBox="0 0 8 8" shape-rendering="crispEdges"><path d="M3 1h1v1h1v1h1v2h-1v1h-1v1h-1v-1h1v-1h-3v-2h3v-1h-1z"/></svg><div>l.aboba.app/ribbit</div></div></div>
+          <div class="body">
+            <div class="name"><span class="badge" style="background:var(--link)" aria-hidden="true">l</span><div><h3>Link</h3><span class="dom">l.aboba.app</span></div></div>
+            <p>A URL shortener. Paste a long, unwieldy link and get back a short one you can actually say out loud.</p>
+            <p class="note" style="color:var(--link)"><b>The frog says:</b> <span style="color:var(--soft)">long links go in, short links hop out.</span></p>
+          </div>
+          <a class="btn" href="https://link.aboba.app">Open Link <svg width="16" height="16" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 1h1v1h1v1h1v2h-1v1h-1v1h-1v-1h1v-1h-3v-2h3v-1h-1z"/></svg></a>
+        </article>
+        <article class="app">
+          <div class="shot s-img" aria-hidden="true"><div class="grid6"><span style="background:#FFE08A"></span><span style="background:#7FD1C4"></span><span style="background:#D63F7F"></span><span style="background:#5FBF5A"></span><span style="background:#A78BFA"></span><span style="background:#FFB938"></span></div></div>
+          <div class="body">
+            <div class="name"><span class="badge" style="background:var(--img)" aria-hidden="true">i</span><div><h3>Img</h3><span class="dom">i.aboba.app</span></div></div>
+            <p>Image hosting and a gallery. Upload, tag and search memes, wallpapers and more, with private uploads when you need them.</p>
+            <p class="note" style="color:var(--img)"><b>The frog says:</b> <span style="color:var(--soft)">home of the finest frog memes, allegedly.</span></p>
+          </div>
+          <a class="btn" href="https://img.aboba.app">Open Img <svg width="16" height="16" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 1h1v1h1v1h1v2h-1v1h-1v1h-1v-1h1v-1h-3v-2h3v-1h-1z"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="team" style="background:color-mix(in srgb,var(--tile) 45%,var(--bg));border-block:3px solid var(--line)">
+    <div class="wrap org">
+      <div>
+        <h2>Meet the leadership team.</h2>
+        <p class="lede">We are a lean organisation. Extremely lean. One-frog lean. Every role at Aboba is held by a single, highly qualified amphibian who refuses to take the suit off.</p>
+      </div>
+      <div>
+        <div class="chart">
+          <div class="boss"><img src="assets/aboba.png" alt="Aboba the frog" width="104" height="104"><b>Aboba</b><span>Chief Executive Frog. Sets the vision. The vision is green.</span></div>
+          <span class="stem"></span>
+          <div class="row">
+            <div class="staff"><img src="assets/aboba.png" alt="Also Aboba" width="84" height="84" class="flip"><b>Aboba</b><span>Chief Technology Frog. Writes the code, then eats the bugs.</span></div>
+            <div class="staff"><img src="assets/aboba.png" alt="Still Aboba" width="84" height="84"><b>Aboba</b><span>Head of Design. Picked the colour palette. Picked green.</span></div>
+            <div class="staff"><img src="assets/aboba.png" alt="Aboba again" width="84" height="84" class="flip"><b>Aboba</b><span>Intern. Unpaid in money, paid generously in flies.</span></div>
+          </div>
+        </div>
+        <p class="hr">Concerns about the org chart can be raised with HR. HR is the frog.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="memo">
+    <div class="wrap split">
+      <article class="memo">
+        <p class="stamp">APPROVED<small>by the frog</small></p>
+        <dl><dt>To</dt><dd>Everyone who uses our apps</dd><dt>From</dt><dd>The office of the CEO (a lily pad)</dd><dt>Re</dt><dd>How we build things around here</dd></dl>
+        <h2 style="font-size:clamp(28px,3.4vw,38px)">Company policy, in four ribbits.</h2>
+        <ul>
+          <li><div><b>One app, one job.</b><span>If a feature needs a manual, it needs to be a smaller feature.</span></div></li>
+          <li><div><b>Fast to open, quick to leave.</b><span>You came to do a thing. Do the thing, then go enjoy your pond.</span></div></li>
+          <li><div><b>We follow your lights.</b><span>Light mode by day, dark mode by night, whichever your device asks for.</span></div></li>
+          <li><div><b>The suit stays on.</b><span>Small does not mean sloppy. Professionalism is non-negotiable.</span></div></li>
+        </ul>
+      </article>
+      <aside class="report" aria-labelledby="rep">
+        <h2 id="rep" style="font-size:clamp(28px,3.4vw,38px)">Annual report, abridged.</h2>
+        <div class="figs">
+          <div class="fig"><b>3</b><span>apps in production</span></div>
+          <div class="fig"><b>1</b><span>frog on the payroll</span></div>
+          <div class="fig"><b>0</b><span>board meetings held</span></div>
+          <div class="fig live"><b data-flies>0</b><span>flies eaten on this visit</span></div>
+        </div>
+        <div class="time"><h3>Where the frog's week goes</h3><div><span>Shipping apps</span><i style="--w:45%;--c:var(--tether)"></i><b>45%</b></div><div><span>Catching flies</span><i style="--w:30%;--c:var(--link)"></i><b>30%</b></div><div><span>Sitting on lily pad</span><i style="--w:20%;--c:var(--img)"></i><b>20%</b></div><div><span>Meetings</span><i style="--w:5%;--c:var(--muted)"></i><b>5%</b></div></div>
+        <p class="fine">Figures audited by the frog. The frog found no issues with the frog.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="band" id="faq" style="padding-top:0">
+    <div class="wrap faq">
+      <div>
+        <h2>Questions, answered with a straight face.</h2>
+        <p class="lede">Anything not covered here can go straight to the top. The top is the frog.</p>
+      </div>
+      <div>
+        <details open><summary>What is aboba.app?</summary><p>A family of small apps: Tether for your links-in-bio, Link for shortening URLs, and Img for hosting images. Each one lives on its own subdomain and does one thing well.</p></details>
+        <details><summary>What does "aboba" mean?</summary><p>We asked the frog. The frog said "ribbit". Legal advised us to leave it there.</p></details>
+        <details><summary>Is the frog okay?</summary><p>The frog is thriving. It is 32 by 32 pixels, impeccably dressed, and has never once missed a deadline it set for itself.</p></details>
+        <details><summary>Are you hiring?</summary><p>Every position is filled by the frog. There is one opening for a fly, but we can't in good conscience recommend it.</p></details>
+        <details><summary>Why is the frog wearing a suit?</summary><p>Dress for the job you want. The frog wanted every job.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band close" id="contact">
+    <div class="wrap">
+      <img src="assets/aboba.png" alt="" width="128" height="128">
+      <div>
+        <h2>Got a small idea? The frog is listening.</h2>
+        <p>Feedback, bug reports, app ideas and fly-related enquiries are all welcome.</p>
+        <span class="mail">danielbohry@gmail.com</span>
+      </div>
+      <a class="btn" href="mailto:danielbohry@gmail.com">Email the frog</a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>&copy; 2026 aboba.app. Small apps, one frog. No flies were harmed; several were eaten.</span>
+  <nav aria-label="Footer"><a href="https://tether.aboba.app">Tether</a><a href="https://link.aboba.app">Link</a><a href="https://img.aboba.app">Img</a><a href="#top">Back to the pond</a></nav>
+</footer>
 </body>
 </html>
