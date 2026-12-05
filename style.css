@@ -158,6 +158,7 @@ h1 {
 }
 .badge-tether { background: #7C3AED; }
 .badge-link { background: #3E9646; }
+.badge-img { background: #D63F7F; }
 .meta { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .meta strong { font-family: "Pixelify Sans", sans-serif; font-size: 24px; }
 .meta span { font-size: 15px; color: var(--muted); }
