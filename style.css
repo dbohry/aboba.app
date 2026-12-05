@@ -164,7 +164,6 @@ details p{padding:0 20px 18px;color:var(--soft);max-width:62ch}
 .close h2{margin-bottom:6px}
 .close p{opacity:.92;font-size:17px}
 .close .btn{background:#14201A;color:#FFF6D6;border-color:#14201A;box-shadow:5px 5px 0 #FFE08A}
-.mail{display:block;margin-top:10px;font-weight:600;opacity:1}
 footer{padding-block:36px 44px;display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;color:var(--muted);font-size:14px}
 footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 footer a{text-decoration:none}
