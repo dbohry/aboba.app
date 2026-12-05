@@ -14,7 +14,7 @@
 
 This is the landing page for [aboba.app](https://aboba.app), the home of a family of small apps.
 
-It's plain HTML and CSS: `index.html`, `style.css` and `assets/`. There is no build step, and it follows your light or dark setting.
+It's plain HTML, CSS and a little JavaScript: `index.html`, `style.css`, `script.js` and `assets/`. There is no build step, and it follows your light or dark setting. The script draws the pixel pond in the hero and lets you feed the CEO a fly.
 
 Contact: [danielbohry@gmail.com](mailto:danielbohry@gmail.com)
 
