@@ -20,4 +20,6 @@ It's plain HTML and CSS: `index.html`, `style.css` and `assets/`. There is no bu
 python3 -m http.server 8000
 ```
 
+Contact: [danielbohry@gmail.com](mailto:danielbohry@gmail.com)
+
 <sub>Served by Caddy from a clone of this repo.</sub>
