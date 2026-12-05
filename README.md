@@ -16,10 +16,6 @@ This is the landing page for [aboba.app](https://aboba.app), the home of a famil
 
 It's plain HTML and CSS: `index.html`, `style.css` and `assets/`. There is no build step, and it follows your light or dark setting.
 
-```bash
-python3 -m http.server 8000
-```
-
 Contact: [danielbohry@gmail.com](mailto:danielbohry@gmail.com)
 
 <sub>Served by Caddy from a clone of this repo.</sub>
