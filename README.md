@@ -1,11 +1,23 @@
+<div align="center">
+
+<img src="assets/aboba.png" alt="Aboba, a pixel-art frog in a suit" width="128" height="128">
+
 # aboba.app
 
-Landing page for [aboba.app](https://aboba.app), the home of a family of small apps.
+**Small apps, one frog.**
 
-Static site: `index.html`, `style.css` and `assets/`. No build step. Follows the visitor's light/dark setting.
+[Tether](https://tether.aboba.app) · [Link](https://link.aboba.app)
 
-Preview locally:
+</div>
+
+---
+
+This is the landing page for [aboba.app](https://aboba.app), the home of a family of small apps.
+
+It's plain HTML and CSS: `index.html`, `style.css` and `assets/`. There is no build step, and it follows your light or dark setting.
 
 ```bash
 python3 -m http.server 8000
 ```
+
+<sub>Hosted on GitHub Pages. The domain is set by `CNAME`.</sub>
